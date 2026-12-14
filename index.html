@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ECLYVOR · Sitios web, automatizaciones y contenido publicitario para negocios</title>
+  <meta name="description" content="Ayudamos a negocios y emprendimientos a verse profesionales, atraer clientes con contenido publicitario y ahorrar tiempo con automatizaciones. Hablemos por WhatsApp.">
+  <meta name="theme-color" content="#0a0a0f">
+
+  <!-- PENDIENTE (V1.0): con la URL final, añadir <link rel="canonical"> y og:url,
+       y convertir og:image en una URL absoluta -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="ECLYVOR">
+  <meta property="og:title" content="ECLYVOR · Soluciones digitales claras para tu negocio">
+  <meta property="og:description" content="Sitios web, automatizaciones y contenido publicitario moderno para atraer clientes y trabajar con menos tareas repetitivas.">
+  <meta property="og:image" content="assets/compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logotipo de ECLYVOR sobre fondo oscuro con acento violeta">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icono-180.png">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "ECLYVOR",
+    "description": "Soluciones digitales para negocios: sitios web y landing pages, automatizaciones y contenido publicitario moderno.",
+    "knowsAbout": ["Sitios web y landing pages", "Automatización de procesos", "Contenido publicitario digital"]
+  }
+  </script>
+</head>
+<body>
+  <div class="luz-eclipse" aria-hidden="true" data-luz-eclipse></div>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera" data-cabecera>
+    <div class="contenedor cabecera-interior">
+      <a class="logo" href="#inicio" aria-label="ECLYVOR, ir al inicio">
+        <span class="logo-marca" aria-hidden="true"></span>
+        <span>ECLY<span class="logo-acento">V</span>OR</span>
+      </a>
+
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" data-boton-menu>
+        <span class="boton-menu-barra"></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Principal" data-menu>
+        <ul class="menu-lista">
+          <li><a href="#reto">Tu reto</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#proyectos">Demostraciones</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+        </ul>
+        <a class="boton boton-primario boton-sm" href="#contacto">Hablemos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- 1. Portada -->
+    <section class="portada" id="inicio" aria-labelledby="portada-titulo">
+      <div class="marcador" data-marcador></div>
+      <div class="contenedor portada-interior">
+        <div>
+          <p class="antetitulo">Soluciones digitales para negocios</p>
+          <h1 class="portada-titulo" id="portada-titulo">
+            Haz que tu negocio destaque, atraiga clientes y <span class="texto-acento">trabaje con menos esfuerzo manual.</span>
+          </h1>
+          <p class="portada-intro">
+            En ECLYVOR diseñamos sitios web claros, contenido publicitario que capta la atención y automatizaciones que eliminan tareas repetitivas en tu día a día.
+          </p>
+          <div class="portada-acciones">
+            <a class="boton boton-primario" href="#reto">Explorar soluciones</a>
+            <a class="boton boton-secundario" href="#proyectos">Ver demostraciones</a>
+          </div>
+          <ul class="portada-pilares" aria-label="Servicios disponibles">
+            <li>Sitios web y landing pages</li>
+            <li>Automatizaciones</li>
+            <li>Contenido publicitario</li>
+          </ul>
+        </div>
+
+        <figure class="portada-escenario">
+          <div class="eclipse-marco">
+            <div class="eclipse-imagen-wrap">
+              <img
+                src="assets/eclipse-portada.jpg"
+                alt="Composición visual inspirada en un eclipse violeta mostrando una interfaz móvil clara y órbitas de conexión digital"
+                width="1152"
+                height="864"
+                fetchpriority="high"
+                decoding="async"
+              >
+            </div>
+            <div class="eclipse-transformacion" aria-label="Ejemplo de transformación digital">
+              <div class="estado-caja">
+                <span class="estado-etiqueta">Antes</span>
+                <strong>Enlaces dispersos y mensajes copiados a mano</strong>
+              </div>
+              <span class="estado-flecha" aria-hidden="true">
+                <svg class="icono" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+              <div class="estado-caja estado-caja--despues">
+                <span class="estado-etiqueta">Con ECLYVOR</span>
+                <strong>Web clara, anuncios con identidad y avisos automáticos</strong>
+              </div>
+            </div>
+          </div>
+          <figcaption>Cuando tu presencia digital se alinea, tu negocio proyecta lo que realmente vale.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. Selector de reto (Experiencia principal) -->
+    <section class="seccion seccion-alt" id="reto" aria-labelledby="reto-titulo">
+      <div class="contenedor">
+        <header class="seccion-cabecera aparecer">
+          <p class="antetitulo">Diagnóstico rápido</p>
+          <h2 class="seccion-titulo" id="reto-titulo">¿Qué reto se parece más a tu negocio hoy?</h2>
+          <p class="seccion-intro">Elige una situación para ver cómo una solución digital clara puede ayudarte sin complicarte con términos técnicos.</p>
+        </header>
+
+        <div class="reto-layout aparecer">
+          <div class="reto-lista" role="tablist" aria-label="Retos frecuentes de negocio" data-reto-lista>
+            <button
+              class="reto-opcion"
+              type="button"
+              role="tab"
+              id="tab-clientes"
+              aria-selected="true"
+              aria-controls="panel-reto"
+              data-reto-id="clientes"
+            >
+              <span class="reto-num">01 / Visibilidad</span>
+              <span class="reto-titulo">“Me cuesta atraer clientes.”</span>
+              <span class="reto-pista">Publicas o ofreces un buen servicio, pero pocas personas se detienen a preguntar.</span>
+            </button>
+
+            <button
+              class="reto-opcion"
+              type="button"
+              role="tab"
+              id="tab-imagen"
+              aria-selected="false"
+              aria-controls="panel-reto"
+              data-reto-id="imagen"
+            >
+              <span class="reto-num">02 / Presencia</span>
+              <span class="reto-titulo">“Mi negocio no se ve como realmente es.”</span>
+              <span class="reto-pista">Tu trabajo es de calidad, pero tu web o perfil actual no transmite esa confianza.</span>
+            </button>
+
+            <button
+              class="reto-opcion"
+              type="button"
+              role="tab"
+              id="tab-tiempo"
+              aria-selected="false"
+              aria-controls="panel-reto"
+              data-reto-id="tiempo"
+            >
+              <span class="reto-num">03 / Operación</span>
+              <span class="reto-titulo">“Pierdo tiempo en tareas repetitivas.”</span>
+              <span class="reto-pista">Pasas horas copiando pedidos, respondiendo lo mismo o ordenando datos a mano.</span>
+            </button>
+          </div>
+
+          <div
+            class="reto-visor"
+            id="panel-reto"
+            role="tabpanel"
+            aria-labelledby="tab-clientes"
+            tabindex="0"
+            data-reto-visor
+          >
+            <div>
+              <div class="reto-visor-cabecera">
+                <span class="etiqueta" data-reto-solucion-tag>Contenido publicitario + Landing</span>
+                <span class="suave" style="font-size: var(--t-xs);" data-reto-enfoque>Enfoque: captar atención y convertir visitas</span>
+              </div>
+              <h3 class="reto-visor-titulo" data-reto-visor-titulo>Haz que te descubran con piezas que detienen el scroll</h3>
+              <p class="reto-visor-desc" data-reto-visor-desc>
+                Creamos imágenes y videos publicitarios adaptados a tu marca para tus anuncios y redes, conectados a una página clara donde el visitante entiende tu oferta y te escribe por WhatsApp en un toque.
+              </p>
+            </div>
+
+            <div class="reto-escena" data-reto-escena>
+              <div class="reto-escena-cabecera">
+                <span data-reto-escena-nombre>Recorrido sugerido</span>
+                <span data-reto-escena-meta>Anuncio → Página → WhatsApp</span>
+              </div>
+              <div class="reto-escena-pasos" data-reto-escena-pasos>
+                <div class="reto-escena-item">
+                  <span class="reto-escena-punto" aria-hidden="true">1</span>
+                  <div>
+                    <strong>Pieza visual con identidad propia</strong>
+                    <span>Una imagen o video corto muestra tu producto o servicio sin verse genérico.</span>
+                  </div>
+                </div>
+                <div class="reto-escena-item reto-escena-item--destacado">
+                  <span class="reto-escena-punto" aria-hidden="true">2</span>
+                  <div>
+                    <strong>Llegada a una página enfocada en un objetivo</strong>
+                    <span>El cliente ve qué ofreces, resuelve sus dudas básicas y da el siguiente paso.</span>
+                  </div>
+                </div>
+                <div class="reto-escena-item">
+                  <span class="reto-escena-punto" aria-hidden="true">3</span>
+                  <div>
+                    <strong>Conversación directa en tu WhatsApp</strong>
+                    <span>Recibes un mensaje claro con lo que la persona necesita.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="reto-visor-pie">
+              <a class="boton boton-primario boton-sm" href="#contacto">Cuéntanos tu caso</a>
+              <a class="tarjeta-enlace" href="#servicios">Ver detalle de servicios →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Servicios -->
+    <section class="seccion" id="servicios" aria-labelledby="servicios-titulo">
+      <div class="contenedor">
+        <header class="seccion-cabecera aparecer">
+          <p class="antetitulo">Servicios disponibles</p>
+          <h2 class="seccion-titulo" id="servicios-titulo">Soluciones claras para cada necesidad</h2>
+          <p class="seccion-intro">Tres áreas concretas que hoy ofrecemos para fortalecer la imagen, el alcance y el orden de tu negocio.</p>
+        </header>
+
+        <div class="rejilla">
+          <article class="tarjeta aparecer">
+            <div class="tarjeta-visual">
+              <img
+                src="assets/servicio-web.jpg"
+                alt="Ejemplo visual de sitio web y versión móvil con estética oscura y acentos violeta"
+                width="1344"
+                height="756"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <h3 class="tarjeta-titulo">Sitios web y landing pages</h3>
+            <p class="tarjeta-problema"><strong>Problema que resuelve:</strong> cuando tus clientes buscan tu negocio y solo encuentran redes desordenadas o una web lenta.</p>
+            <p>Diseñamos páginas rápidas y fáciles de entender desde el celular para explicar qué haces y facilitar que te escriban.</p>
+            <ul class="lista-check">
+              <li>Adaptadas a celular desde el primer trazo</li>
+              <li>Textos claros pensados para tus clientes</li>
+              <li>Botones directos a tu WhatsApp o formulario</li>
+            </ul>
+          </article>
+
+          <article class="tarjeta aparecer">
+            <div class="tarjeta-visual">
+              <img
+                src="assets/servicio-automatizacion.jpg"
+                alt="Ilustración de tres nodos conectados por un arco de luz violeta representando una automatización"
+                width="1344"
+                height="756"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <h3 class="tarjeta-titulo">Automatizaciones</h3>
+            <p class="tarjeta-problema"><strong>Problema que resuelve:</strong> cuando pierdes tiempo copiando datos de formularios, mensajes o pedidos a mano.</p>
+            <p>Conectamos tus herramientas para que los registros, avisos y tareas repetitivas ocurran solos en segundo plano.</p>
+            <ul class="lista-check">
+              <li>Registro automático de solicitudes y pedidos</li>
+              <li>Avisos instantáneos cuando entra un cliente</li>
+              <li>Menos errores manuales en el día a día</li>
+            </ul>
+          </article>
+
+          <article class="tarjeta aparecer">
+            <div class="tarjeta-visual">
+              <img
+                src="assets/servicio-publicidad.jpg"
+                alt="Escenario de estudio publicitario iluminado por un anillo de luz violeta estilo eclipse"
+                width="1344"
+                height="756"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <h3 class="tarjeta-titulo">Contenido publicitario moderno</h3>
+            <p class="tarjeta-problema"><strong>Problema que resuelve:</strong> cuando tus publicaciones pasan desapercibidas o no reflejan la calidad de tu marca.</p>
+            <p>Creamos imágenes y videos cortos diseñados con la identidad de tu negocio para anunciar tus productos o servicios.</p>
+            <ul class="lista-check">
+              <li>Piezas visuales pensadas para redes y anuncios</li>
+              <li>Coherencia con los colores y estilo de tu marca</li>
+              <li>Enfoque directo en mostrar el valor de tu oferta</li>
+            </ul>
+          </article>
+        </div>
+
+        <aside class="proximamente aparecer" aria-label="Servicios en preparación">
+          <span class="etiqueta">Próximamente · Demostrativo</span>
+          <p>
+            <strong>Agentes de inteligencia artificial y nuevas integraciones.</strong>
+            Estamos desarrollando y probando asistentes con IA capaces de responder preguntas frecuentes y apoyar flujos internos. Todavía no los ofrecemos como servicio activo; los habilitaremos cuando cumplan nuestro estándar de calidad.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4. Demostraciones -->
+    <section class="seccion seccion-alt" id="proyectos" aria-labelledby="proyectos-titulo">
+      <div class="contenedor">
+        <header class="seccion-cabecera aparecer">
+          <p class="antetitulo">Demostraciones</p>
+          <h2 class="seccion-titulo" id="proyectos-titulo">Proyectos reales y demos conceptuales</h2>
+          <p class="seccion-intro">Diferenciamos con total transparencia lo que ya es un proyecto real de los conceptos creados para mostrar cómo funcionan nuestras soluciones.</p>
+        </header>
+
+        <div class="demos-filtros aparecer" role="group" aria-label="Filtrar demostraciones por categoría" data-demos-filtros>
+          <button class="filtro-btn" type="button" aria-pressed="true" data-filtro="Todas">Todas</button>
+          <button class="filtro-btn" type="button" aria-pressed="false" data-filtro="Web">Web</button>
+          <button class="filtro-btn" type="button" aria-pressed="false" data-filtro="Automatización">Automatización</button>
+          <button class="filtro-btn" type="button" aria-pressed="false" data-filtro="Contenido">Contenido</button>
+          <button class="filtro-btn" type="button" aria-pressed="false" data-filtro="Próximamente">Próximamente</button>
+        </div>
+
+        <!-- Las tarjetas se generan desde js/config.js -->
+        <div class="rejilla" data-proyectos>
+          <noscript><p class="suave">Activa JavaScript para explorar los proyectos y demos por categoría.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Proceso (Carrusel automático) -->
+    <section class="seccion" id="proceso" aria-labelledby="proceso-titulo">
+      <div class="contenedor">
+        <header class="seccion-cabecera aparecer">
+          <p class="antetitulo">Proceso transparente</p>
+          <h2 class="seccion-titulo" id="proceso-titulo">De la primera charla a tu solución funcionando</h2>
+          <p class="seccion-intro">Recorre las cuatro etapas para saber siempre qué recibes y cómo participas en cada momento.</p>
+        </header>
+
+        <div class="carrusel aparecer" role="region" aria-roledescription="carrusel" aria-label="Etapas del proceso de trabajo" data-carrusel>
+          <div class="carrusel-barra">
+            <div class="carrusel-indicadores" role="tablist" aria-label="Seleccionar etapa del proceso">
+              <button class="carrusel-dot" type="button" role="tab" aria-selected="true" data-carrusel-ir="0">
+                <span>01</span> Conversación
+              </button>
+              <button class="carrusel-dot" type="button" role="tab" aria-selected="false" data-carrusel-ir="1">
+                <span>02</span> Propuesta
+              </button>
+              <button class="carrusel-dot" type="button" role="tab" aria-selected="false" data-carrusel-ir="2">
+                <span>03</span> Construcción
+              </button>
+              <button class="carrusel-dot" type="button" role="tab" aria-selected="false" data-carrusel-ir="3">
+                <span>04</span> Entrega
+              </button>
+            </div>
+
+            <div class="carrusel-controles">
+              <button class="carrusel-flecha" type="button" aria-label="Etapa anterior" data-carrusel-prev>
+                <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <button class="carrusel-flecha" type="button" aria-label="Siguiente etapa" data-carrusel-next>
+                <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="carrusel-progreso" aria-hidden="true">
+            <span class="carrusel-progreso-luz" data-carrusel-progreso></span>
+          </div>
+
+          <div class="carrusel-ventana" data-carrusel-ventana>
+            <ol class="carrusel-pista" data-carrusel-pista>
+              <li class="paso carrusel-slide" data-carrusel-slide>
+                <span class="paso-num">01 · Conversación</span>
+                <h3 class="paso-titulo">Entendemos tu negocio</h3>
+                <p>Nos cuentas qué vendes, cuál es tu reto actual y qué te gustaría mejorar. Sin compromiso ni tecnicismos.</p>
+                <div class="paso-detalles">
+                  <span><strong>Qué recibes:</strong> diagnóstico inicial y recomendación honesta.</span>
+                  <span><strong>Cómo participas:</strong> nos cuentas tu caso en una charla breve por WhatsApp.</span>
+                </div>
+              </li>
+
+              <li class="paso carrusel-slide" data-carrusel-slide>
+                <span class="paso-num">02 · Propuesta</span>
+                <h3 class="paso-titulo">Definimos el camino</h3>
+                <p>Aterrizamos exactamente qué vamos a construir, cuánto tiempo tomará y cuál será la inversión.</p>
+                <div class="paso-detalles">
+                  <span><strong>Qué recibes:</strong> alcance por escrito, plazos y presupuesto cerrado.</span>
+                  <span><strong>Cómo participas:</strong> apruebas el plan antes de empezar.</span>
+                </div>
+              </li>
+
+              <li class="paso carrusel-slide" data-carrusel-slide>
+                <span class="paso-num">03 · Construcción</span>
+                <h3 class="paso-titulo">Avances visibles</h3>
+                <p>Diseñamos y construimos por etapas, mostrándote el progreso real para ajustar detalles a tiempo.</p>
+                <div class="paso-detalles">
+                  <span><strong>Qué recibes:</strong> vistas previas funcionales de tu web, pieza o flujo.</span>
+                  <span><strong>Cómo participas:</strong> revisas los avances y nos das tu visto bueno.</span>
+                </div>
+              </li>
+
+              <li class="paso carrusel-slide" data-carrusel-slide>
+                <span class="paso-num">04 · Entrega y soporte</span>
+                <h3 class="paso-titulo">Puesta en marcha</h3>
+                <p>Publicamos o activamos tu solución, te explicamos cómo usarla y seguimos disponibles si necesitas ajustes.</p>
+                <div class="paso-detalles">
+                  <span><strong>Qué recibes:</strong> solución publicada y guía sencilla de uso.</span>
+                  <span><strong>Cómo participas:</strong> pruebas todo en vivo con nuestro acompañamiento.</span>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contacto -->
+    <section class="seccion seccion-alt" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="contenedor">
+        <div class="contacto-panel aparecer">
+          <div class="contacto-texto">
+            <p class="antetitulo">Contacto sin presión</p>
+            <h2 class="seccion-titulo" id="contacto-titulo">¿Conversamos sobre lo que necesita tu negocio?</h2>
+            <p class="seccion-intro">Escríbenos con total tranquilidad. Cuéntanos qué te gustaría mejorar y te respondemos por WhatsApp con ideas claras, sin compromisos.</p>
+            <a class="boton boton-secundario" href="#contacto" data-whatsapp>
+              <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg>
+              Iniciar chat por WhatsApp
+            </a>
+            <p class="aviso" id="aviso-whatsapp" data-aviso-whatsapp hidden>
+              Provisional: el número de WhatsApp aún no está configurado (js/config.js).
+            </p>
+            <p class="contacto-alt" hidden>
+              También puedes escribir a: <a href="#" data-correo></a>
+            </p>
+          </div>
+
+          <form class="formulario" data-formulario>
+            <div class="campo">
+              <label for="nombre">Tu nombre</label>
+              <input id="nombre" name="nombre" autocomplete="name" required aria-errormessage="nombre-error">
+              <p class="campo-error" id="nombre-error">Escribe tu nombre para saber cómo saludarte.</p>
+            </div>
+            <div class="campo">
+              <label for="negocio">Tipo de negocio <span>(opcional)</span></label>
+              <input id="negocio" name="negocio" placeholder="Ej.: cafetería, tienda de ropa, consultorio">
+            </div>
+            <div class="campo">
+              <label for="servicio">¿En qué podemos ayudarte?</label>
+              <select id="servicio" name="servicio">
+                <option>Sitio web o landing page</option>
+                <option>Automatización de tareas</option>
+                <option>Contenido publicitario (imágenes o video)</option>
+                <option>Aún no lo sé, quiero orientación</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="detalle">Cuéntanos brevemente tu reto</label>
+              <textarea id="detalle" name="detalle" rows="3" required aria-errormessage="detalle-error"></textarea>
+              <p class="campo-error" id="detalle-error">Cuéntanos en una o dos líneas qué necesitas.</p>
+            </div>
+            <button class="boton boton-primario" type="submit">
+              <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg>
+              Preparar mensaje en WhatsApp
+            </button>
+            <p class="formulario-nota">Se abrirá WhatsApp con tu mensaje ya escrito para que decidas enviarlo. No guardamos ningún dato.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-interior">
+      <div class="pie-marca">
+        <a class="logo" href="#inicio">
+          <span class="logo-marca" aria-hidden="true"></span>
+          <span>ECLY<span class="logo-acento">V</span>OR</span>
+        </a>
+        <p class="suave">Soluciones digitales para negocios: sitios web, automatizaciones y contenido publicitario moderno.</p>
+      </div>
+      <nav aria-label="Pie de página">
+        <ul class="pie-menu">
+          <li><a href="#reto">Tu reto</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#proyectos">Demostraciones</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+        </ul>
+      </nav>
+      <ul class="pie-redes" data-redes></ul>
+      <p class="pie-legal suave">© <span data-anio>2026</span> ECLYVOR. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
